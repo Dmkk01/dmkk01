@@ -5,7 +5,8 @@
 - Mobile Development with React Native 
 - Web Scraping with Golang
 
-### Work/Projects in progress
+### Work experience
+- Lead Frontend Engineer at [Dweve](https://dweve.com/)
 - Working as a part-time developer (Next.js, Django) at [Bank.green](https://bank.green/)
 - Worked as a full-time senior full stack developer (Sveltekit) at [Frontnow](https://frontnow.com/)
 - Worked as a part-time front lead developer (Vue.js) at [MaturaIT](https://www.maturait.pl/)
@@ -14,6 +15,9 @@
 - Worked as a full-time junior frontend developer (Java, React) at [Atlas Copco](https://www.atlascopcogroup.com/en) in the R&D Department.
 
 ### Some of my other work
+- [EscapeHop](https://www.escapehop.com/) — Escape room finder by city, brand, and theme
+- [GolfOtter](https://www.golfotter.com/) — Golf course finder for the Netherlands and Belgium
+- [PinClack](https://www.pinclack.com/) — Bowling alley and lane finder
 - [Lernavi](https://www.lernavi.com) — Global school and education-provider directory
 - [GymRoam](https://www.gymroam.com) — Global gym and fitness-venue finder
 - [Local Manual](https://localmanual.com) — Practical guides for living and moving abroad
