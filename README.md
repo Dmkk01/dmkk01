@@ -1,7 +1,7 @@
 ## Hi there, I'm Dominik and I'm a self-taught passionate developer
 
 ### My interests include: 
-- Web Development with React/Next.js and Svelte/Sveltekit 
+- Web Development with React/Next.js, Tanstack and Svelte/Sveltekit 
 - Mobile Development with React Native 
 - Web Scraping with Golang
 
