@@ -6,7 +6,7 @@
 - Web Scraping with Golang
 
 ### Work experience
-- Lead Frontend Engineer at [Dweve](https://dweve.com/)
+- Working as a Lead Frontend Engineer at [Dweve](https://dweve.com/)
 - Working as a part-time developer (Next.js, Django) at [Bank.green](https://bank.green/)
 - Worked as a full-time senior full stack developer (Sveltekit) at [Frontnow](https://frontnow.com/)
 - Worked as a part-time front lead developer (Vue.js) at [MaturaIT](https://www.maturait.pl/)
